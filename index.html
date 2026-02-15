@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisi Mercato: Focus 3 Camere 3 Bagni - Certaldo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Chart Container Customization */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            height: 350px;
+            max-height: 400px;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #c7a17a; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #a08060; }
+
+        /* Navbar Active State */
+        .nav-link.active { color: #b45309; border-bottom: 2px solid #b45309; }
+        
+        /* Section Spacing */
+        section { scroll-margin-top: 100px; }
+    </style>
+    <!-- Chosen Palette: Tuscan Earth -->
+    <!-- Structure: Landing Page Layout tailored for 3Bed/3Bath Property -->
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50 border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-amber-800 tracking-tight">InvestiCertaldo</span>
+                    <span class="hidden md:block ml-2 text-xs bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">Asset: 3 Camere / 3 Bagni</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#overview" class="nav-link text-sm font-medium text-stone-500 hover:text-stone-900 transition-colors py-5">Panoramica Asset</a>
+                    <a href="#demand" class="nav-link text-sm font-medium text-stone-500 hover:text-stone-900 transition-colors py-5">Domanda</a>
+                    <a href="#supply" class="nav-link text-sm font-medium text-stone-500 hover:text-stone-900 transition-colors py-5">Confronto Prezzi</a>
+                    <a href="#dates" class="nav-link text-sm font-medium text-stone-500 hover:text-stone-900 transition-colors py-5">Calendario</a>
+                    <a href="#strategy" class="nav-link text-sm font-medium text-stone-500 hover:text-stone-900 transition-colors py-5">Strategia</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative bg-gradient-to-br from-amber-50 to-stone-100 pt-32 pb-20 border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-amber-200 text-amber-900 text-sm font-bold mb-4">Analisi Personalizzata</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-stone-900 tracking-tight mb-4">
+                Potenziale Asset: <span class="text-amber-700">3 Camere & 3 Bagni</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-stone-600">
+                Questa configurazione è un "Unicorno" a Certaldo. L'analisi mostra come sfruttare la rarità dei 3 bagni per massimizzare l'ADR.
+            </p>
+            <div class="mt-8 flex justify-center gap-4">
+                <a href="#strategy" class="px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-amber-700 hover:bg-amber-800 md:text-lg transition shadow-sm">
+                    Vedi Strategia "3 Suites"
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+        
+        <!-- SECTION 1: OVERVIEW -->
+        <section id="overview">
+            <div class="border-l-4 border-amber-500 pl-6 mb-8">
+                <h2 class="text-3xl font-bold text-stone-800">Proiezione Performance</h2>
+                <p class="text-lg text-stone-600 mt-2">Stima specifica per la tipologia 3 Camere/3 Bagni.</p>
+            </div>
+
+            <!-- KPI Grid Customized -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="bg-white p-6 rounded-xl shadow-sm ring-1 ring-stone-900/5 hover:shadow-md transition-shadow border-t-4 border-amber-600">
+                    <p class="text-sm text-stone-500 font-medium uppercase tracking-wider">ADR Target</p>
+                    <div class="flex items-baseline mt-1">
+                        <h3 class="text-3xl font-bold text-stone-800">€195 - €230</h3>
+                    </div>
+                    <p class="text-xs text-green-600 mt-2 font-bold">Molto sopra la media (€115)</p>
+                    <p class="text-xs text-stone-400">Grazie al fattore "3 Bagni"</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm ring-1 ring-stone-900/5 hover:shadow-md transition-shadow">
+                    <p class="text-sm text-stone-500 font-medium uppercase tracking-wider">Capacità Ideale</p>
+                    <div class="flex items-baseline mt-1">
+                        <h3 class="text-3xl font-bold text-stone-800">6 Ospiti</h3>
+                        <span class="ml-2 text-sm font-medium text-stone-400">(3 Coppie)</span>
+                    </div>
+                    <p class="text-xs text-stone-400 mt-2">Configurazione più redditizia</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm ring-1 ring-stone-900/5 hover:shadow-md transition-shadow">
+                    <p class="text-sm text-stone-500 font-medium uppercase tracking-wider">RevPAR Stimato</p>
+                    <div class="flex items-baseline mt-1">
+                        <h3 class="text-3xl font-bold text-stone-800">€130+</h3>
+                    </div>
+                    <p class="text-xs text-stone-400 mt-2">Doppio rispetto alla media locale</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm ring-1 ring-stone-900/5 hover:shadow-md transition-shadow">
+                    <p class="text-sm text-stone-500 font-medium uppercase tracking-wider">Concorrenza Diretta</p>
+                    <div class="flex items-baseline mt-1">
+                        <h3 class="text-3xl font-bold text-stone-800 text-green-600">Bassa</h3>
+                    </div>
+                    <p class="text-xs text-stone-400 mt-2">Pochi immobili hanno 3 bagni</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm ring-1 ring-stone-900/5 p-8 flex flex-col md:flex-row gap-8 items-center">
+                <div class="flex-1">
+                    <h3 class="text-xl font-bold text-stone-800 mb-3">L'Analisi del "Fattore 3 Bagni"</h3>
+                    <p class="text-stone-600 leading-relaxed mb-4">
+                        Avere <strong>3 bagni per 3 camere</strong> cambia completamente il gioco. Non stai più competendo con i normali appartamenti, ma con le Ville e i Boutique Hotel.
+                    </p>
+                    <p class="text-stone-600 leading-relaxed font-medium">
+                        Il problema principale per i gruppi di adulti (es. 3 coppie di amici) è condividere il bagno. Risolvendo questo problema, puoi chiedere un <strong>premium price del 40%</strong> rispetto a un trilocale con un solo bagno, pur ospitando lo stesso numero di persone.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-stone-200">
+
+        <!-- SECTION 2: SUPPLY (Moved up for context) -->
+        <section id="supply">
+            <div class="border-l-4 border-amber-500 pl-6 mb-8">
+                <h2 class="text-3xl font-bold text-stone-800">Il Tuo Posizionamento di Prezzo</h2>
+                <p class="text-lg text-stone-600 mt-2">Dove si colloca il tuo immobile rispetto al mercato.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm ring-1 ring-stone-900/5 mb-8">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-lg font-bold text-stone-700">Confronto ADR per Tipologia</h3>
+                </div>
+                <div class="chart-container">
+                    <canvas id="adrChart"></canvas>
+                </div>
+                <p class="text-center text-sm text-stone-500 mt-4">Nota come la tua proprietà si posiziona tra i grandi appartamenti e le ville indipendenti.</p>
+            </div>
+        </section>
+
+        <hr class="border-stone-200">
+
+        <!-- SECTION 3: DEMAND -->
+        <section id="demand">
+            <div class="border-l-4 border-amber-500 pl-6 mb-8">
+                <h2 class="text-3xl font-bold text-stone-800">Chi Cerca 3 Camere + 3 Bagni?</h2>
+                <p class="text-lg text-stone-600 mt-2">Domanda specifica per grandi formati.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Seasonality Chart -->
+                <div class="bg-white p-6 rounded-xl shadow-sm ring-1 ring-stone-900/5">
+                    <h3 class="text-lg font-bold text-stone-700 mb-6">Stagionalità & Prezzi (Target 6 Pax)</h3>
+                    <div class="chart-container">
+                        <canvas id="seasonalityChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Specific Target Insight -->
+                <div class="flex flex-col gap-6">
+                    <div class="bg-indigo-50 p-6 rounded-xl border border-indigo-100 flex-1">
+                        <h3 class="font-bold text-indigo-900 mb-4 text-xl">Il cliente perfetto per te</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="font-bold text-indigo-800">1. Il "Pod" Americano (Gold Target)</h4>
+                                <p class="text-sm text-indigo-700 mt-1">Gruppi di 3 coppie di amici (boomers o pensionati) in tour in Toscana.
+                                <br><strong>Esigenza:</strong> Privacy assoluta. Ognuno vuole la sua "suite" (camera + bagno privato). Non vogliono fare la fila per la doccia.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-indigo-800">2. Famiglie Multigenerazionali</h4>
+                                <p class="text-sm text-indigo-700 mt-1">Nonni + Genitori + Nipoti.
+                                <br><strong>Esigenza:</strong> I nonni vogliono il loro bagno e la loro privacy lontano dal caos dei nipoti.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-indigo-800">3. Gruppi Wedding</h4>
+                                <p class="text-sm text-indigo-700 mt-1">Ospiti per matrimoni a Palazzo Pretorio.
+                                <br><strong>Esigenza:</strong> Spazio per prepararsi (trucco/parrucco) che richiede specchi e bagni multipli.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-stone-200">
+
+        <!-- SECTION 4: STRATEGY -->
+        <section id="strategy" class="pb-12">
+            <div class="border-l-4 border-amber-500 pl-6 mb-8">
+                <h2 class="text-3xl font-bold text-stone-800">Strategia "3 Suites"</h2>
+                <p class="text-lg text-stone-600 mt-2">Come vendere questo asset al meglio.</p>
+            </div>
+
+            <!-- SWOT Optimized -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <div class="bg-white p-6 border-l-4 border-green-500 shadow-sm ring-1 ring-stone-900/5">
+                    <h4 class="font-bold text-stone-800 mb-2 text-lg">Il Tuo Superpotere (Strengths)</h4>
+                    <p class="text-sm text-stone-600 mb-2">A Certaldo, il 90% degli appartamenti ha 1 o max 2 bagni.</p>
+                    <ul class="list-disc list-inside text-sm text-stone-600 font-medium">
+                        <li>Rapporto 1:1 Camera/Bagno (Rarissimo).</li>
+                        <li>Capacità di ospitare 6 adulti senza sacrificare il comfort.</li>
+                        <li>Appeal per il mercato Luxury accessibile.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 border-l-4 border-amber-500 shadow-sm ring-1 ring-stone-900/5">
+                    <h4 class="font-bold text-stone-800 mb-2 text-lg">Strategia di Marketing Consigliata</h4>
+                    <ul class="list-disc list-inside text-sm text-stone-600">
+                        <li><strong>Titolo Listing:</strong> Usa parole chiave come "3 Suites", "3 Bathrooms", "En-suite".</li>
+                        <li><strong>Foto:</strong> Fotografa ogni bagno abbinato alla sua camera per mostrare la connessione privata.</li>
+                        <li><strong>Prezzo:</strong> Non prezzarti come un appartamento. Prezzati "per persona". €35 a testa x 6 persone = €210/notte (facile da vendere).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Calendar Opportunities specific for Groups -->
+            <h3 class="text-2xl font-bold text-stone-800 mb-4">Date "High Yield" per Gruppi</h3>
+            <div class="bg-white rounded-xl shadow-sm ring-1 ring-stone-900/5 overflow-hidden">
+                <table class="min-w-full divide-y divide-stone-200">
+                    <thead class="bg-stone-50">
+                        <tr>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-stone-500 uppercase tracking-wider">Evento</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-stone-500 uppercase tracking-wider">Target</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-stone-500 uppercase tracking-wider">Strategia Prezzo (Tua Casa)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-stone-200 text-sm">
+                        <tr>
+                            <td class="px-6 py-4 font-bold text-stone-800">Mercantia (Luglio)</td>
+                            <td class="px-6 py-4 text-stone-600">Compagnie di artisti o turisti</td>
+                            <td class="px-6 py-4 text-green-700 font-bold">€450+ / notte (Min. 5 notti)</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-bold text-stone-800">Matrimoni (Mag/Giu/Set)</td>
+                            <td class="px-6 py-4 text-stone-600">Famiglie degli sposi</td>
+                            <td class="px-6 py-4 text-green-700 font-bold">€350 / notte (Weekend)</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-bold text-stone-800">Boccaccesca (Ottobre)</td>
+                            <td class="px-6 py-4 text-stone-600">Gruppi Foodie</td>
+                            <td class="px-6 py-4 text-green-700 font-bold">€280 / notte</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="font-medium text-stone-200 mb-2">Analisi Personalizzata Asset: 3 Camere / 3 Bagni</p>
+            <button onclick="window.print()" class="mt-6 px-4 py-2 bg-stone-700 hover:bg-stone-600 text-white rounded text-sm transition-colors">
+                Stampa Analisi PDF
+            </button>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // --- ScrollSpy Logic ---
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            let current = '';
+            sections.forEach(section => {
+                if (pageYOffset >= (section.offsetTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        const colorPrimary = '#b45309'; 
+
+        // 1. Seasonality Chart (Adjusted for Higher Value Property)
+        const ctxSeason = document.getElementById('seasonalityChart').getContext('2d');
+        new Chart(ctxSeason, {
+            type: 'line',
+            data: {
+                labels: ['Gen', 'Feb', 'Mar', 'Apr', 'Mag', 'Giu', 'Lug', 'Ago', 'Set', 'Ott', 'Nov', 'Dic'],
+                datasets: [
+                    {
+                        label: 'Tuo Prezzo Target (€)',
+                        data: [140, 130, 160, 200, 210, 240, 320, 300, 250, 210, 150, 180], // Higher ADR
+                        borderColor: colorPrimary,
+                        backgroundColor: colorPrimary,
+                        yAxisID: 'y',
+                        tension: 0.4,
+                        borderWidth: 3
+                    },
+                    {
+                        label: 'Occupazione Mercato (%)',
+                        data: [35, 40, 55, 65, 70, 75, 92, 88, 78, 65, 45, 50],
+                        borderColor: '#9ca3af',
+                        backgroundColor: 'rgba(156, 163, 175, 0.1)',
+                        fill: true,
+                        yAxisID: 'y1',
+                        tension: 0.4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: { mode: 'index', intersect: false },
+                plugins: { legend: { position: 'top' } },
+                scales: {
+                    y: { type: 'linear', position: 'left', title: {display:true, text:'Prezzo (€)'} },
+                    y1: { type: 'linear', position: 'right', min: 0, max: 100, grid: {drawOnChartArea: false} }
+                }
+            }
+        });
+
+        // 2. ADR Comparison Chart (Highlighting the specific property)
+        const ctxAdr = document.getElementById('adrChart').getContext('2d');
+        new Chart(ctxAdr, {
+            type: 'bar',
+            data: {
+                labels: ['Monolocale', 'Trilocale (1 Bagno)', 'Trilocale (2 Bagni)', 'TUA PROPRIETÀ', 'Villa Lusso'],
+                datasets: [{
+                    label: 'Prezzo Medio Giornaliero (€)',
+                    data: [75, 130, 155, 210, 350],
+                    backgroundColor: [
+                        '#e7e5e4', // Mono
+                        '#d6d3d1', // Tri 1 bath
+                        '#a8a29e', // Tri 2 bath
+                        '#b45309', // THIS PROPERTY (Highlighted)
+                        '#78350f'  // Villa
+                    ],
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { 
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return context.raw + ' € / notte';
+                            }
+                        }
+                    }
+                },
+                scales: { y: { beginAtZero: true } }
+            }
+        });
+    </script>
+</body>
+</html>
